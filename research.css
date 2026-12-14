@@ -1,1 +1,124 @@
 .workscreen.overview{background:none}.workspace.overview-mode #scene{display:block;opacity:.6;pointer-events:none}.workspace.overview-mode #workscreen{background:linear-gradient(90deg,#06101df5,#06101d70 68%,#06101d22);padding-top:32px}.overviewhero{display:flex;justify-content:space-between;align-items:flex-start;min-height:290px;gap:40px}.overviewhero h1{font-family:Cormorant,serif;font-size:61px;line-height:1.04;font-weight:500;letter-spacing:-1.6px;margin:17px 0;color:#e8e9df}.overviewhero p{font-size:12px;line-height:1.9;color:#9ebaca}.overviewhero button{font-size:10px}.projecttags{display:flex;gap:9px;margin:20px 0}.projecttags span{font-size:9px;color:#83b5c5;border:1px solid #6f9ca636;border-radius:20px;padding:5px 9px}.overviewpulse{width:230px;margin:30px 20px 0;background:#0b2232c7;backdrop-filter:blur(14px);border:1px solid #86b1c23b;border-radius:12px;padding:19px}.overviewpulse>span{display:block;font-size:8px;letter-spacing:1.7px;color:#a6c1c7}.overviewpulse>b{display:block;font-weight:400;font-size:58px;color:#e0c291;line-height:1.3}.overviewpulse>small{font-size:10px;color:#96b6c8}.overviewpulse p{font-size:10px}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:20px 0 13px}.sectionhead h2{font-family:Cormorant,serif;font-size:27px;font-weight:500;margin:0;color:#dfddd4}.sectionhead>span{font-size:9px;color:#6d93a7}.sectionhead button{font-size:10px}.stagerail{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}.stagerail button{background:#0b2132c9;backdrop-filter:blur(10px);text-align:left;padding:13px 10px;border-color:#94b1c42e}.stagerail button:hover{border-color:#d6b67988;transform:translateY(-3px)}.stagerail small{font-size:9px;color:#b29c7b}.stagerail b{font-size:11px;font-weight:500;display:block;margin:10px 0;color:#c5dbe4}.stagerail span{font-size:8px;color:#668b9f}.overviewcharts{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.chartcard{background:linear-gradient(140deg,#102b3ed9,#071725f5);border:1px solid #7fa8b329;border-radius:11px;padding:19px 20px;min-width:0}.charttitle{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;min-height:40px}.charttitle h3{font-size:12px;font-weight:500;color:#d0e0e5;margin:0}.charttitle span{font-size:9px;line-height:1.7;color:#6e99ae}.plot{width:100%;height:auto;max-height:300px;display:block}.plot text{font:12px Manrope,Arial,sans-serif;fill:#9ab7c8}.plot .donut-total{font-size:29px;font-weight:500;fill:#dcebf0}.overviewcharts .chartcard{padding:16px}.overviewcharts .charttitle{display:block;min-height:42px}.overviewcharts .charttitle span{display:block;margin-top:5px}.overviewcharts .plot{min-height:140px}.overviewcharts .plot text{font-size:15px}.overviewcharts .donut .donut-total{font-size:32px}.chartgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.chartbase{font-size:10px;color:#97b7be;margin-left:auto}.customchart{margin:28px 0 10px;padding:5px 20px 20px;border:1px solid #d5b57d3b;border-radius:12px;background:#102332b3}.customchart .filterbar{align-items:flex-end}.customchart .filterbar label{margin:0}.customchart .filterbar select{font-size:11px;width:210px}.customchart .filterbar button{margin-bottom:1px}#customplot{max-width:900px;margin:15px auto}.nochart{padding:40px;text-align:center;color:#8ba8b7;font-size:12px}.addquestionbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid #d2b07760;background:linear-gradient(120deg,#5d492d35,#13394b66);border-radius:11px;padding:16px;margin:18px 0 8px}.addquestionbar>div{flex:1;min-width:180px}.addquestionbar b{font-size:12px;color:#e8d2ac;display:block;font-weight:500}.addquestionbar span{font-size:9px;color:#91acb8;display:block;line-height:1.7;margin-top:4px}.addquestionbar select{font-size:10px;width:155px}.addquestionbar button{font-size:10px}.addbottom{width:100%;border:1px dashed #bda26f65;background:#c3a36609;color:#d3bc94;margin:15px 0;padding:17px;font-size:12px}.topbar nav{gap:15px}.topbar nav button{font-size:9px}.topbar .tools{gap:3px}.topbar{gap:12px}.brand{min-width:140px}@media(max-width:1100px){.overviewhero h1{font-size:50px}.overviewpulse{margin-right:0}.stagerail{grid-template-columns:repeat(4,1fr)}.overviewcharts{grid-template-columns:1fr 1fr}.overviewcharts article:last-child{grid-column:1/-1}.topbar nav{gap:11px}.topbar nav button{font-size:8px}.brand{min-width:125px}}@media(max-width:760px){.overviewhero{display:block}.overviewhero h1{font-size:44px}.overviewpulse{width:100%;margin:16px 0}.overviewpulse>b{font-size:40px}.overviewcharts,.chartgrid{grid-template-columns:1fr}.overviewcharts article:last-child{grid-column:auto}.stagerail{grid-template-columns:repeat(2,1fr)}.sectionhead{align-items:flex-start}.sectionhead>span{max-width:140px}.charttitle{display:block}.charttitle span{display:block;margin-top:5px}.addquestionbar{display:block}.addquestionbar select,.addquestionbar button{margin-top:12px;width:100%}.customchart .filterbar select{width:100%}.customchart .filterbar label{width:100%}.topbar nav{justify-content:flex-start;gap:15px}.topbar nav button{font-size:9px}.chartbase{margin:5px 0}}
+/* Comfortable reading sizes shared by all research screens. */
+html,body{font-size:16px;line-height:1.55}
+.topbar nav{gap:20px;min-width:0}
+.topbar nav button{font-size:14px;padding:24px 0}
+.topbar .tools button{font-size:13px}
+.brand small{font-size:11px;letter-spacing:1px;color:#a9bdcb}
+.statusbar{height:56px;font-size:12px;gap:18px;color:#a5bdcc}
+.statusbar button,.statusbar .right{font-size:12px}
+.workspace{bottom:56px}
+.caption p,.caption.compact p,.overviewhero p{font-size:16px;line-height:1.75}
+.caption button,.controls button,.map-top button,.map-top select{font-size:14px}
+.caption .eyebrow,.drawer .eyebrow,.introcopy .eyebrow,.eyebrow2,.workhead small,.map-top small,.code-heading small{font-size:12px;letter-spacing:1.5px}
+.project-mini span,.scene-tip,.introfoot,.metricstrip span{font-size:12px;color:#a2bac9}
+.project-mini b{font-size:15px}
+.scene-label,.scene-label.sun-label,.scene-label.network-label,.scene-label.doc-label{font-size:14px;max-width:270px;padding:9px 14px}
+.scene-tip{max-width:45%;line-height:1.6}
+.drawer{width:min(480px,calc(100% - 44px))}
+.drawer p,.drawer ul,.answer{font-size:16px;line-height:1.75}
+.drawer h3{font-size:17px}
+.drawer .note,.drawer .chip{font-size:13px;color:#a6c4d2}
+.drawer button,.minirow,.check{font-size:14px}
+.rowlink{font-size:15px!important;gap:14px}
+.rowlink small{font-size:13px}
+.check{align-items:flex-start}
+.check input{flex-shrink:0;margin-top:5px;width:18px;height:18px}
+.introcopy p{font-size:16px}.introcopy button{font-size:15px}
+.tourbar{font-size:14px}.tourbar button{font-size:13px}
+.toast{font-size:15px;max-width:90%;line-height:1.6}
+.map-bottom{font-size:14px}.map-menu button{font-size:14px}
+.workhead p{font-size:15px;line-height:1.7}
+.workhead button,.filterbar>*,.filterbar input,.filterbar select{font-size:14px}
+.workhead{flex-wrap:wrap}.workhead .actionrow{flex-shrink:0}
+.statcard small{font-size:14px;color:#a5c1d0}.statcard b{font-size:30px}
+.tablewrap{max-height:calc(100% - 320px)}
+.answers{font-size:15px}.answers th,.answers td{padding:14px 16px}
+.answers td{color:#c1d5e0}.answers td:first-child{color:#9bb8cc}
+.tag,.tablefoot,.tablefoot button,.columnbox label{font-size:13px}
+.tablefoot{gap:16px;flex-wrap:wrap}.columnbox input{width:18px;height:18px}
+.buildergrid{grid-template-columns:220px minmax(340px,1fr) 300px;gap:20px}
+.buildertools h3,.qsettings h3{font-size:17px}
+.buildertools button,.qsettings input,.qsettings select,.qsettings textarea{font-size:15px}
+.buildertools p,.qsettings .rule,.fieldhelp,.workscreen .notice{font-size:13px;line-height:1.75;color:#a6becd}
+.qsettings label,.qsettings button,.connection-trail span{font-size:14px}
+.qcard .qtop{font-size:13px;color:#a0bbcc}
+.qcard .qtop button{font-size:14px;min-width:32px;min-height:32px}
+.qcard h4{font-size:17px;line-height:1.65}
+.qcard .option,.previewform label{font-size:16px;line-height:1.65}
+.qcard .qinput{height:auto;min-height:42px;font-size:14px;color:#a0bbcc}
+.qcard .scale{flex-wrap:wrap}.qcard .scale i{font-size:15px}
+.addquestionbar b,.addbottom{font-size:16px}
+.addquestionbar span{font-size:13px}
+.addquestionbar select{font-size:14px;width:190px}
+.addquestionbar button{font-size:14px}
+.code-layout{grid-template-columns:220px minmax(0,1fr) 300px}
+.code-side h3,.schema{font-size:13px;color:#a0bdcc}
+.file,.editor-top,.editor-bottom button{font-size:14px}
+.editor-top span:last-child,.editor-bottom small{font-size:12px;color:#a0bdcc}
+.editor-top,.editor-bottom{flex-wrap:wrap;gap:10px}
+textarea#python{font-size:16px;line-height:1.8}
+.code-result h3{font-size:18px}.code-result p{font-size:15px}
+.code-result pre{font-size:14px}.barchart label{font-size:14px}
+.overviewhero{gap:24px}.overviewhero button,.sectionhead button{font-size:14px}
+.projecttags{flex-wrap:wrap}.projecttags span{font-size:13px;color:#a2c6d4}
+.overviewpulse{width:280px;flex-shrink:0}
+.overviewpulse>span,.overviewpulse>small,.overviewpulse p{font-size:13px}
+.sectionhead{flex-wrap:wrap}.sectionhead>span{font-size:13px;color:#a4bfce}
+.sectionhead h2{font-size:34px}
+.stagerail{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.stagerail button{padding:16px}.stagerail b{font-size:16px}
+.stagerail small,.stagerail span{font-size:13px;color:#a4bfce}
+.charttitle{display:block;min-height:64px}.charttitle h3{font-size:17px;line-height:1.5}
+.charttitle span{display:block;font-size:13px;color:#a1bdcc;margin-top:5px}
+.chartcard{overflow-x:auto}.plot{min-width:540px;max-height:none}
+.plot text,.overviewcharts .plot text{font-size:18px;fill:#b8cedc}
+.plot .donut-total,.overviewcharts .donut .donut-total{font-size:32px}
+.overviewcharts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.overviewcharts .charttitle{min-height:64px}
+.overviewcharts article:last-child{grid-column:1/-1}
+.overviewcharts article:last-child .plot{max-width:900px}
+.chartbase,.customchart .filterbar select{font-size:14px}
+.customchart .filterbar select{width:260px;max-width:100%}
+#customplot{overflow-x:auto}.nochart{font-size:15px}
+@media(min-width:1700px){.stagerail{grid-template-columns:repeat(8,minmax(0,1fr))}.overviewcharts{grid-template-columns:repeat(3,minmax(0,1fr))}.overviewcharts article:last-child{grid-column:auto}}
+@media(max-width:1400px){
+ .topbar{height:128px;flex-wrap:wrap;justify-content:space-between;padding:12px 24px;gap:0}
+ .topbar nav{order:3;flex:1 0 100%;justify-content:flex-start;gap:24px;overflow-x:auto}
+ .topbar nav button{font-size:14px;padding:13px 0}
+ .topbar nav button.active:after{bottom:5px}
+ .workspace{top:128px}.tourbar{top:140px}
+ .chartgrid{grid-template-columns:1fr}.chartgrid .plot{max-width:900px}
+ .buildergrid{grid-template-columns:200px minmax(0,1fr)}
+ .qsettings{grid-column:1/-1}
+ .code-layout{grid-template-columns:170px minmax(0,1fr);height:auto}
+ .code-result{grid-column:1/-1}.editor{min-height:400px}
+}
+@media(max-width:1000px){
+ .overviewcharts{grid-template-columns:1fr}.overviewcharts article:last-child{grid-column:auto}
+ .overviewhero{flex-wrap:wrap}.overviewpulse{width:100%;margin:0 0 20px}
+ .statusbar .hide-mobile{display:none}.statusbar{padding:0 18px;gap:12px}
+ .statusbar .right{margin-left:auto}.caption{width:280px}
+}
+@media(max-width:760px){
+ .topbar{padding:10px 16px}.topbar nav{gap:22px;justify-content:flex-start}
+ .topbar nav button{font-size:14px}.brand small{font-size:11px}
+ .workscreen{padding:20px 16px}.workhead .actionrow{max-width:none}
+ .workhead h2{line-height:1.15}.statsgrid{grid-template-columns:1fr 1fr}
+ .stagerail{grid-template-columns:1fr 1fr}.stagerail button{padding:12px}
+ .stagerail b{font-size:15px;overflow-wrap:anywhere}
+ .overviewhero p{font-size:16px}.overviewhero h1{font-size:44px}
+ .sectionhead>span{max-width:none}.sectionhead h2{font-size:30px}
+ .buildergrid{display:block}.buildertools button{font-size:14px}
+ .drawer{right:10px;left:10px;width:auto;padding:24px}
+ .caption{left:6%;max-width:270px}.caption p{max-width:260px}
+ .controls{left:14px;right:14px;justify-content:flex-end;flex-wrap:wrap}
+ .controls button{font-size:13px}.statusbar{height:64px;font-size:12px;gap:8px}
+ .statusbar .right{display:none}.statusbar button{font-size:12px;margin-left:auto}
+ .workspace{bottom:64px}.statusbar .live{display:none}
+ .code-layout{grid-template-columns:minmax(0,1fr)}.code-side{display:none}
+ .code-heading{flex-wrap:wrap}.editor-bottom{align-items:flex-start}
+ .map-top{flex-wrap:wrap}.map-top .filters{max-width:none}
+ .map-bottom{font-size:13px}.introfoot{font-size:12px;padding:0 20px}
+ .customchart .filterbar select{width:100%}
+}
